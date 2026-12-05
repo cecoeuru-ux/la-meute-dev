@@ -2890,7 +2890,7 @@ html.fsxon,html.fsxon body{overflow:hidden}
 @media (orientation:landscape) and (max-height:500px){#fsx{flex-direction:row}#fsxc{flex:1.3}.fx-p{width:42%;border-radius:22px 0 0 22px;border-top:0;border-left:1px solid var(--line);margin:0;display:flex;flex-direction:column;justify-content:center}#fsxt{font-size:64px}}
 /* 4.0.69-b2 : plein écran, score depuis le chrono */
 .fx-bt.g{background:var(--gr);color:#fff}
-.fx-rd em{display:block;font-style:normal;color:var(--mute);font-size:12px;font-weight:700;min-height:14px}
+.fx-rd em{display:block;font-style:normal;color:var(--mute);font-size:12px;font-weight:700;height:14px;line-height:14px;overflow:hidden}
 .fx-dim{position:absolute;inset:0;background:rgba(0,0,0,.6);z-index:5}
 .fx-sh{position:absolute;left:0;right:0;bottom:0;z-index:6;background:var(--card);border-top:1px solid var(--line);border-radius:24px 24px 0 0;padding:18px 16px calc(18px + env(safe-area-inset-bottom));box-shadow:0 -20px 60px rgba(0,0,0,.5);max-height:92%;overflow:auto}
 .fx-sh h3{margin:0 40px 6px 0;font-size:14px;color:var(--mute);font-weight:800;letter-spacing:.06em;text-transform:uppercase}
@@ -8829,7 +8829,7 @@ fsPanel=function(force){var p=document.getElementById("fsxp");if(!p||!FS)return;
  document.getElementById("fsxph").textContent=ph;document.getElementById("fsxsb").textContent=sb;
  var br=document.getElementById("fsxbar");br.style.width=Math.round(Math.max(0,Math.min(1,o.e<10&&st!=="f"?0:(st==="f"&&ft&&FS.fin!=null&&tot?FS.fin/tot:o.fr)))*100)+"%";br.style.background=st==="r"?"":(am||ft)?"var(--gr)":o.col;
  var rc=document.getElementById("fsxrc");if(rc){rc.textContent=ft&&rn?String(Math.min(rn,(TM.rc||0)+(st==="f"?0:1)))+" / "+rn:String(TM.rc||0);var rl=document.getElementById("fsxrl");if(rl)rl.textContent=ft&&rn?"Tour":"Tours";
-  var lp=document.getElementById("fsxlp"),L=TM.laps||[];if(lp)lp.textContent=L.length?"dernier "+fsMS(L[L.length-1]-(L.length>1?L[L.length-2]:0)):""}};
+  var lp=document.getElementById("fsxlp"),L=TM.laps||[];if(lp)lp.textContent=L.length?"dernier "+fsMS(L[L.length-1]-(L.length>1?L[L.length-2]:0)):"";if(FS.nl!==L.length){FS.nl=L.length;requestAnimationFrame(fsFit)}}};
 document.addEventListener("click",function(e){var t=e.target.closest&&e.target.closest("[data-fsw],[data-fsp],[data-fx]");if(!t)return;var D=t.dataset;
  if(D.fsw||D.fsp){if(!FS)return;var p=D.fsw?D.fsw.split("|"):null;FS.tg=p?{di:+p[0],bi:+p[1]}:{pso:D.fsp};FS.rnd=fsRnd();if(!(TM.run||(TM.base>0&&!TM.fin)))TM.laps=[];fsPanel(true);return}
  if(!FS||!D.fx)return;
