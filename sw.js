@@ -1,4 +1,4 @@
-/*NV{"v":"4.1.3","b":11,"n":["Hyrox et WOD en plusieurs blocs","Un seul départ de chrono","Pendant le repos, note le score du bloc que tu viens de finir","« Format » n'est plus un bloc à noter, juste un rappel en haut de la séance"]}*/
+/*NV{"v":"4.1.3","b":12,"n":["Hyrox et WOD en plusieurs blocs","Un seul départ de chrono","Pendant le repos, note le score du bloc que tu viens de finir","« Format » n'est plus un bloc à noter, juste un rappel en haut de la séance"]}*/
 /* La Meute CrossFit : ouverture de l'appli même sans réseau */
 var CACHE="meute-v141";
 var CORE=["./","./index.html","./manifest.webmanifest","./icon-192.png","./icon-512.png","./apple-touch-icon.png","./favicon.png","./polices/Anton-Regular.woff","./polices/BarlowCondensed-SemiBold.woff","./polices/BarlowCondensed-Bold.woff","./polices/Barlow-Regular.woff","./polices/Barlow-Medium.woff","./polices/Barlow-SemiBold.woff"];
