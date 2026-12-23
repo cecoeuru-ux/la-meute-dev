@@ -1,6 +1,6 @@
-/*NV{"v":"4.1.3","b":12,"n":["Hyrox et WOD en plusieurs blocs","Un seul départ de chrono","Pendant le repos, note le score du bloc que tu viens de finir","« Format » n'est plus un bloc à noter, juste un rappel en haut de la séance"]}*/
+/*NV{"v":"4.1.4","b":1,"n":["Le chrono ne se perd plus","Mes progrès sur un seul écran","Mon rang en échelle","Barre du bas plus lisible"]}*/
 /* La Meute CrossFit : ouverture de l'appli même sans réseau */
-var CACHE="meute-v141";
+var CACHE="meute-v142";
 var CORE=["./","./index.html","./manifest.webmanifest","./icon-192.png","./icon-512.png","./apple-touch-icon.png","./favicon.png","./polices/Anton-Regular.woff","./polices/BarlowCondensed-SemiBold.woff","./polices/BarlowCondensed-Bold.woff","./polices/Barlow-Regular.woff","./polices/Barlow-Medium.woff","./polices/Barlow-SemiBold.woff"];
 self.addEventListener("install",function(e){e.waitUntil(caches.open(CACHE).then(function(c){return Promise.all(CORE.map(function(u){return c.add(u).catch(function(){})}))}).then(function(){return self.skipWaiting()}))});
 self.addEventListener("activate",function(e){e.waitUntil(caches.keys().then(function(ks){return Promise.all(ks.filter(function(k){return k!==CACHE}).map(function(k){return caches.delete(k)}))}).then(function(){return self.clients.claim()}))});
