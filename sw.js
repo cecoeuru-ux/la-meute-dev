@@ -1,4 +1,4 @@
-/*NV{"v":"4.1.9","b":2,"n":["Akela et tes données","Confidentialité mise à jour","Fiche « L'IA dans l'appli » plus courte","Notifications"]}*/
+/*NV{"v":"4.1.9","b":3,"n":["Akela et tes données","Confidentialité mise à jour","Fiche « L'IA dans l'appli » plus courte","Notifications"]}*/
 /* La Meute CrossFit : ouverture de l'appli même sans réseau */
 var CACHE="meute-v147";
 var CORE=["./","./index.html","./manifest.webmanifest","./icon-192.png","./icon-512.png","./apple-touch-icon.png","./favicon.png","./polices/Anton-Regular.woff","./polices/BarlowCondensed-SemiBold.woff","./polices/BarlowCondensed-Bold.woff","./polices/Barlow-Regular.woff","./polices/Barlow-Medium.woff","./polices/Barlow-SemiBold.woff"];
