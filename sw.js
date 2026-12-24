@@ -1,4 +1,4 @@
-/*NV{"v":"4.1.17","b":2,"n":["Plus de défilement dans le vide","Espace coach"]}*/
+/*NV{"v":"4.1.17","b":3,"n":["Plus de défilement dans le vide","Espace coach"]}*/
 /* La Meute CrossFit : ouverture de l'appli même sans réseau */
 var CACHE="meute-v155";
 var CORE=["./","./index.html","./manifest.webmanifest","./icon-192.png","./icon-512.png","./apple-touch-icon.png","./favicon.png","./polices/Anton-Regular.woff","./polices/BarlowCondensed-SemiBold.woff","./polices/BarlowCondensed-Bold.woff","./polices/Barlow-Regular.woff","./polices/Barlow-Medium.woff","./polices/Barlow-SemiBold.woff"];
