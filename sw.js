@@ -1,4 +1,4 @@
-/*NV{"v":"4.1.15","b":3,"n":["Semaine à venir en résumé","Tours mieux affichés","Story d'un WOD en team","Espace coach refait"]}*/
+/*NV{"v":"4.1.15","b":4,"n":["Semaine à venir en résumé","Tours mieux affichés","Story d'un WOD en team","Espace coach refait"]}*/
 /* La Meute CrossFit : ouverture de l'appli même sans réseau */
 var CACHE="meute-v153";
 var CORE=["./","./index.html","./manifest.webmanifest","./icon-192.png","./icon-512.png","./apple-touch-icon.png","./favicon.png","./polices/Anton-Regular.woff","./polices/BarlowCondensed-SemiBold.woff","./polices/BarlowCondensed-Bold.woff","./polices/Barlow-Regular.woff","./polices/Barlow-Medium.woff","./polices/Barlow-SemiBold.woff"];
