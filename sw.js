@@ -1,4 +1,4 @@
-/*NV{"v":"4.1.32","b":1,"n":["Bandeau du Réveillon","Pastilles des jours","Fiches plus nettes"]}*/
+/*NV{"v":"4.1.32","b":2,"n":["Bandeau du Réveillon","Pastilles des jours","Fiches plus nettes"]}*/
 /* La Meute CrossFit : ouverture de l'appli même sans réseau */
 var CACHE="meute-v170";
 var CORE=["./","./index.html","./manifest.webmanifest","./icon-192.png","./icon-512.png","./apple-touch-icon.png","./favicon.png","./polices/Anton-Regular.woff","./polices/BarlowCondensed-SemiBold.woff","./polices/BarlowCondensed-Bold.woff","./polices/Barlow-Regular.woff","./polices/Barlow-Medium.woff","./polices/Barlow-SemiBold.woff"];
