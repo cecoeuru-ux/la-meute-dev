@@ -1,4 +1,4 @@
-/*NV{"v":"4.1.25","b":1,"n":["WOD perso à la place de la séance","Un WOD perso fait un jour de séance compte maintenant, pour toute la meute","Points et rang","Semaine terminée"]}*/
+/*NV{"v":"4.1.25","b":2,"n":["WOD perso à la place de la séance","Un WOD perso fait un jour de séance compte maintenant, pour toute la meute","Points et rang","Semaine terminée"]}*/
 /* La Meute CrossFit : ouverture de l'appli même sans réseau */
 var CACHE="meute-v163";
 var CORE=["./","./index.html","./manifest.webmanifest","./icon-192.png","./icon-512.png","./apple-touch-icon.png","./favicon.png","./polices/Anton-Regular.woff","./polices/BarlowCondensed-SemiBold.woff","./polices/BarlowCondensed-Bold.woff","./polices/Barlow-Regular.woff","./polices/Barlow-Medium.woff","./polices/Barlow-SemiBold.woff"];
