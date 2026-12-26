@@ -1,4 +1,4 @@
-/*NV{"v":"4.1.28","b":2,"n":["Benchmarks en tuiles","Saisie sans clavier","Charges sur un écran","Semaines passées"]}*/
+/*NV{"v":"4.1.28","b":3,"n":["Benchmarks en tuiles","Saisie sans clavier","Charges sur un écran","Semaines passées"]}*/
 /* La Meute CrossFit : ouverture de l'appli même sans réseau */
 var CACHE="meute-v166";
 var CORE=["./","./index.html","./manifest.webmanifest","./icon-192.png","./icon-512.png","./apple-touch-icon.png","./favicon.png","./polices/Anton-Regular.woff","./polices/BarlowCondensed-SemiBold.woff","./polices/BarlowCondensed-Bold.woff","./polices/Barlow-Regular.woff","./polices/Barlow-Medium.woff","./polices/Barlow-SemiBold.woff"];
