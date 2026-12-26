@@ -1,6 +1,6 @@
-/*NV{"v":"4.1.24","b":2,"n":["Protocole RM redessiné","Une erreur pendant le test","La courbe de ta montée","Séance validée sur un écran"]}*/
+/*NV{"v":"4.1.25","b":1,"n":["WOD perso à la place de la séance","Un WOD perso fait un jour de séance compte maintenant, pour toute la meute","Points et rang","Semaine terminée"]}*/
 /* La Meute CrossFit : ouverture de l'appli même sans réseau */
-var CACHE="meute-v162";
+var CACHE="meute-v163";
 var CORE=["./","./index.html","./manifest.webmanifest","./icon-192.png","./icon-512.png","./apple-touch-icon.png","./favicon.png","./polices/Anton-Regular.woff","./polices/BarlowCondensed-SemiBold.woff","./polices/BarlowCondensed-Bold.woff","./polices/Barlow-Regular.woff","./polices/Barlow-Medium.woff","./polices/Barlow-SemiBold.woff"];
 self.addEventListener("install",function(e){e.waitUntil(caches.open(CACHE).then(function(c){return Promise.all(CORE.map(function(u){return c.add(new Request(u,{cache:"reload"})).catch(function(){})}))}).then(function(){return self.skipWaiting()}))});
 self.addEventListener("activate",function(e){e.waitUntil(caches.keys().then(function(ks){return Promise.all(ks.filter(function(k){return k!==CACHE}).map(function(k){return caches.delete(k)}))}).then(function(){return self.clients.claim()}))});
