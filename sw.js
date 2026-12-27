@@ -1,4 +1,4 @@
-/*NV{"v":"4.1.42","b":2,"n":["Jour de repos","Semaine terminée avec un repos","Repos et assiduité"]}*/
+/*NV{"v":"4.1.42","b":3,"n":["Jour de repos","Semaine terminée avec un repos","Repos et assiduité"]}*/
 /* La Meute CrossFit : ouverture de l'appli même sans réseau */
 var CACHE="meute-v180";
 var CORE=["./","./index.html","./manifest.webmanifest","./icon-192.png","./icon-512.png","./apple-touch-icon.png","./favicon.png","./polices/Anton-Regular.woff","./polices/BarlowCondensed-SemiBold.woff","./polices/BarlowCondensed-Bold.woff","./polices/Barlow-Regular.woff","./polices/Barlow-Medium.woff","./polices/Barlow-SemiBold.woff"];
