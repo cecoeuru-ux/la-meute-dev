@@ -1,4 +1,4 @@
-/*NV{"v":"4.1.38","b":1,"n":["WOD perso pour plus tard","Samedi et dimanche dans la semaine","Jour violet au calendrier","Titre de ton WOD"]}*/
+/*NV{"v":"4.1.38","b":2,"n":["WOD perso pour plus tard","Samedi et dimanche dans la semaine","Jour violet au calendrier","Titre de ton WOD"]}*/
 /* La Meute CrossFit : ouverture de l'appli même sans réseau */
 var CACHE="meute-v176";
 var CORE=["./","./index.html","./manifest.webmanifest","./icon-192.png","./icon-512.png","./apple-touch-icon.png","./favicon.png","./polices/Anton-Regular.woff","./polices/BarlowCondensed-SemiBold.woff","./polices/BarlowCondensed-Bold.woff","./polices/Barlow-Regular.woff","./polices/Barlow-Medium.woff","./polices/Barlow-SemiBold.woff"];
