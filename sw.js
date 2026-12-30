@@ -1,4 +1,4 @@
-/*NV{"v":"4.1.57","b":1,"n":["Le Réveillon se valide tout seul","Assiduité juste dès ton arrivée","Présences plus justes côté coach"]}*/
+/*NV{"v":"4.1.57","b":2,"n":["Le Réveillon se valide tout seul","Assiduité juste dès ton arrivée","Présences plus justes côté coach"]}*/
 /* La Meute CrossFit : ouverture de l'appli même sans réseau */
 var CACHE="meute-v196";
 var CORE=["./","./index.html","./manifest.webmanifest","./icon-192.png","./icon-512.png","./apple-touch-icon.png","./favicon.png","./polices/Anton-Regular.woff","./polices/BarlowCondensed-SemiBold.woff","./polices/BarlowCondensed-Bold.woff","./polices/Barlow-Regular.woff","./polices/Barlow-Medium.woff","./polices/Barlow-SemiBold.woff"];
