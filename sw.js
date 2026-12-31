@@ -1,4 +1,4 @@
-/*NV{"v":"4.1.58","b":7,"n":["Une séance oubliée peut être validée par Cédric","Tes résultats et tes PR ne changent pas"]}*/
+/*NV{"v":"4.1.58","b":8,"n":["Une séance oubliée peut être validée par Cédric","Tes résultats et tes PR ne changent pas"]}*/
 /* La Meute CrossFit : ouverture de l'appli même sans réseau */
 var CACHE="meute-v197";
 var CORE=["./","./index.html","./manifest.webmanifest","./icon-192.png","./icon-512.png","./apple-touch-icon.png","./favicon.png","./polices/Anton-Regular.woff","./polices/BarlowCondensed-SemiBold.woff","./polices/BarlowCondensed-Bold.woff","./polices/Barlow-Regular.woff","./polices/Barlow-Medium.woff","./polices/Barlow-SemiBold.woff"];
