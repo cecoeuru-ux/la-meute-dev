@@ -1,6 +1,6 @@
-/*NV{"v":"4.1.61","b":2,"n":["Des boutons plus visibles partout","Ton choix en plein","Les − et + dans un rond"]}*/
+/*NV{"v":"4.1.62","b":1,"n":["Barre du bas accordée au reste"]}*/
 /* La Meute CrossFit : ouverture de l'appli même sans réseau */
-var CACHE="meute-v200";
+var CACHE="meute-v201";
 var CORE=["./","./index.html","./manifest.webmanifest","./icon-192.png","./icon-512.png","./apple-touch-icon.png","./favicon.png","./polices/Anton-Regular.woff","./polices/BarlowCondensed-SemiBold.woff","./polices/BarlowCondensed-Bold.woff","./polices/Barlow-Regular.woff","./polices/Barlow-Medium.woff","./polices/Barlow-SemiBold.woff"];
 self.addEventListener("install",function(e){e.waitUntil(caches.open(CACHE).then(function(c){return Promise.all(CORE.map(function(u){return c.add(new Request(u,{cache:"reload"})).catch(function(){})}))}).then(function(){return self.skipWaiting()}))});
 self.addEventListener("activate",function(e){e.waitUntil(caches.keys().then(function(ks){return Promise.all(ks.filter(function(k){return k!==CACHE}).map(function(k){return caches.delete(k)}))}).then(function(){return self.clients.claim()}))});
