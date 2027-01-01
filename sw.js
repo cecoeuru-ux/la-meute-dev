@@ -1,4 +1,4 @@
-/*NV{"v":"4.1.68","b":5,"n":["Une vraie stratégie","Relais selon les qualités de chacun","Stratégie aussi sur les WOD perso","Consignes du coach"]}*/
+/*NV{"v":"4.1.68","b":6,"n":["Une vraie stratégie","Relais selon les qualités de chacun","Stratégie aussi sur les WOD perso","Consignes du coach"]}*/
 /* La Meute : ouverture de l'appli même sans réseau */
 var CACHE="meute-v207";
 var CORE=["./","./index.html","./manifest.webmanifest","./icon-192.png","./icon-512.png","./apple-touch-icon.png","./favicon.png","./polices/Anton-Regular.woff","./polices/BarlowCondensed-SemiBold.woff","./polices/BarlowCondensed-Bold.woff","./polices/Barlow-Regular.woff","./polices/Barlow-Medium.woff","./polices/Barlow-SemiBold.woff"];
