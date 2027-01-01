@@ -1,4 +1,4 @@
-/*NV{"v":"4.1.72","b":1,"n":["Accès d’un membre","Rien ne change pour les athlètes"]}*/
+/*NV{"v":"4.1.72","b":2,"n":["Accès d’un membre","Rien ne change pour les athlètes"]}*/
 /* La Meute : ouverture de l'appli même sans réseau */
 var CACHE="meute-v211";
 var CORE=["./","./index.html","./manifest.webmanifest","./icon-192.png","./icon-512.png","./apple-touch-icon.png","./favicon.png","./polices/Anton-Regular.woff","./polices/BarlowCondensed-SemiBold.woff","./polices/BarlowCondensed-Bold.woff","./polices/Barlow-Regular.woff","./polices/Barlow-Medium.woff","./polices/Barlow-SemiBold.woff"];
