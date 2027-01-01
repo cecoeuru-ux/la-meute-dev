@@ -1,6 +1,6 @@
-/*NV{"v":"4.1.64","b":4,"n":["Ton solde du Réveillon","Le titre du bilan en entier"]}*/
-/* La Meute CrossFit : ouverture de l'appli même sans réseau */
-var CACHE="meute-v203";
+/*NV{"v":"4.1.65","b":1,"n":["EMOM dans le chrono","À propos plus court","Calendrier plus clair","Les 3 dernières d’abord"]}*/
+/* La Meute : ouverture de l'appli même sans réseau */
+var CACHE="meute-v204";
 var CORE=["./","./index.html","./manifest.webmanifest","./icon-192.png","./icon-512.png","./apple-touch-icon.png","./favicon.png","./polices/Anton-Regular.woff","./polices/BarlowCondensed-SemiBold.woff","./polices/BarlowCondensed-Bold.woff","./polices/Barlow-Regular.woff","./polices/Barlow-Medium.woff","./polices/Barlow-SemiBold.woff"];
 self.addEventListener("install",function(e){e.waitUntil(caches.open(CACHE).then(function(c){return Promise.all(CORE.map(function(u){return c.add(new Request(u,{cache:"reload"})).catch(function(){})}))}).then(function(){return self.skipWaiting()}))});
 self.addEventListener("activate",function(e){e.waitUntil(caches.keys().then(function(ks){return Promise.all(ks.filter(function(k){return k!==CACHE}).map(function(k){return caches.delete(k)}))}).then(function(){return self.clients.claim()}))});
@@ -17,7 +17,7 @@ self.addEventListener("fetch",function(e){var r=e.request;if(r.method!=="GET")re
  if(u.hostname==="fonts.googleapis.com"||u.hostname==="fonts.gstatic.com"){e.respondWith(caches.match(r).then(function(m){return m||fetch(r).then(function(res){return put(r,res)})}))}
 });
 /* Notifications push */
-self.addEventListener("push",function(e){var d={};try{d=e.data?e.data.json():{}}catch(er){d={title:"La Meute CrossFit",body:e.data?e.data.text():""}}
- e.waitUntil(self.registration.showNotification(d.title||"La Meute CrossFit",{body:d.body||"",tag:d.tag||undefined,renotify:!!d.tag,icon:"icon-192.png",badge:"favicon.png",data:{url:d.url||"./"}}))});
+self.addEventListener("push",function(e){var d={};try{d=e.data?e.data.json():{}}catch(er){d={title:"La Meute",body:e.data?e.data.text():""}}
+ e.waitUntil(self.registration.showNotification(d.title||"La Meute",{body:d.body||"",tag:d.tag||undefined,renotify:!!d.tag,icon:"icon-192.png",badge:"favicon.png",data:{url:d.url||"./"}}))});
 self.addEventListener("notificationclick",function(e){e.notification.close();var u=new URL((e.notification.data&&e.notification.data.url)||"./",self.registration.scope).href;
  e.waitUntil(self.clients.matchAll({type:"window",includeUncontrolled:true}).then(function(cs){for(var i=0;i<cs.length;i++){var c=cs[i];if(c.url.indexOf(self.registration.scope)===0&&"focus" in c){c.postMessage({nav:u});return c.focus()}}return self.clients.openWindow(u)}))});
