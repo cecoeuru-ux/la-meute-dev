@@ -1,4 +1,4 @@
-/*NV{"v":"4.1.70","b":1,"n":["Relais un par un","Plan déjà fait"]}*/
+/*NV{"v":"4.1.70","b":2,"n":["Relais un par un","Plan déjà fait"]}*/
 /* La Meute : ouverture de l'appli même sans réseau */
 var CACHE="meute-v209";
 var CORE=["./","./index.html","./manifest.webmanifest","./icon-192.png","./icon-512.png","./apple-touch-icon.png","./favicon.png","./polices/Anton-Regular.woff","./polices/BarlowCondensed-SemiBold.woff","./polices/BarlowCondensed-Bold.woff","./polices/Barlow-Regular.woff","./polices/Barlow-Medium.woff","./polices/Barlow-SemiBold.woff"];
