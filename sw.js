@@ -1,4 +1,4 @@
-/*NV{"v":"4.5.0","b":3,"n":["Le loup est là","Akela devient stratège","Plan de match en équipe","Barre au-dessus de ton PR"]}*/
+/*NV{"v":"4.5.0","b":4,"n":["Le loup est là","Akela devient stratège","Plan de match en équipe","Barre au-dessus de ton PR"]}*/
 /* La Meute : ouverture de l'appli même sans réseau */
 var CACHE="meute-v213";
 var CORE=["./","./index.html","./manifest.webmanifest","./icon-192.png","./icon-512.png","./apple-touch-icon.png","./favicon.png","./polices/Anton-Regular.woff","./polices/BarlowCondensed-SemiBold.woff","./polices/BarlowCondensed-Bold.woff","./polices/Barlow-Regular.woff","./polices/Barlow-Medium.woff","./polices/Barlow-SemiBold.woff"];
