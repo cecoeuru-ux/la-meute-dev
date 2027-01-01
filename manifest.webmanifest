@@ -10,13 +10,13 @@
  "lang": "fr",
  "icons": [
   {
-   "src": "icon-192-loup.png",
+   "src": "icon-192-beta.png",
    "sizes": "192x192",
    "type": "image/png",
    "purpose": "any maskable"
   },
   {
-   "src": "icon-512-loup.png",
+   "src": "icon-512-beta.png",
    "sizes": "512x512",
    "type": "image/png",
    "purpose": "any maskable"
