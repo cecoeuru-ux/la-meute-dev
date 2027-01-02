@@ -1,4 +1,4 @@
-/*NV{"v":"4.5.3","b":1,"n":["Weighted Pull-up en 1RM, 3RM ou reps max","1RM et 3RM déjà réglés","PR du protocole guidé","Roue des charges"]}*/
+/*NV{"v":"4.5.3","b":2,"n":["Weighted Pull-up en 1RM, 3RM ou reps max","1RM et 3RM déjà réglés","PR du protocole guidé","Roue des charges"]}*/
 /* La Meute : ouverture de l'appli même sans réseau */
 var CACHE="meute-v217";
 var CORE=["./","./index.html","./manifest.webmanifest","./icon-192.png","./icon-512.png","./apple-touch-icon.png","./favicon.png","./polices/Anton-Regular.woff","./polices/BarlowCondensed-SemiBold.woff","./polices/BarlowCondensed-Bold.woff","./polices/Barlow-Regular.woff","./polices/Barlow-Medium.woff","./polices/Barlow-SemiBold.woff"];
