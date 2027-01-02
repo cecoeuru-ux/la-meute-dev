@@ -1,4 +1,4 @@
-/*NV{"v":"4.5.5","b":2,"n":["WOD perso reçu d’un binôme","Calories en binôme","Texte style tableau blanc"]}*/
+/*NV{"v":"4.5.5","b":3,"n":["WOD perso reçu d’un binôme","Calories en binôme","Texte style tableau blanc"]}*/
 /* La Meute : ouverture de l'appli même sans réseau */
 var CACHE="meute-v219";
 var CORE=["./","./index.html","./manifest.webmanifest","./icon-192.png","./icon-512.png","./apple-touch-icon.png","./favicon.png","./polices/Anton-Regular.woff","./polices/BarlowCondensed-SemiBold.woff","./polices/BarlowCondensed-Bold.woff","./polices/Barlow-Regular.woff","./polices/Barlow-Medium.woff","./polices/Barlow-SemiBold.woff"];
