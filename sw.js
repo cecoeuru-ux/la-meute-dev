@@ -1,4 +1,4 @@
-/*NV{"v":"4.5.4","b":1,"n":["Charges du binôme à côté des tiennes","Classement des équipes RX + Scaled","Corriger un résultat avec le crayon"]}*/
+/*NV{"v":"4.5.4","b":2,"n":["Charges du binôme à côté des tiennes","Classement des équipes RX + Scaled","Corriger un résultat avec le crayon"]}*/
 /* La Meute : ouverture de l'appli même sans réseau */
 var CACHE="meute-v218";
 var CORE=["./","./index.html","./manifest.webmanifest","./icon-192.png","./icon-512.png","./apple-touch-icon.png","./favicon.png","./polices/Anton-Regular.woff","./polices/BarlowCondensed-SemiBold.woff","./polices/BarlowCondensed-Bold.woff","./polices/Barlow-Regular.woff","./polices/Barlow-Medium.woff","./polices/Barlow-SemiBold.woff"];
